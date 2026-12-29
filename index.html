@@ -113,5 +113,6 @@
     const img=document.getElementById('mainVisual');
     document.querySelectorAll('.tabs button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');img.style.opacity=.25;setTimeout(()=>{img.src=btn.dataset.img;img.style.opacity=1;},180)}));
   </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
